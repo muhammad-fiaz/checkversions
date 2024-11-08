@@ -1,5 +1,10 @@
 from setuptools import setup, find_packages
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from checkversions.version import get_Version
 
 VERSION = "0.0.5"
@@ -39,7 +44,7 @@ setup(
   'setuptools==74.1.2',
         'pytest==8.3.3',
         'dotsetup==0.0.2',
-        'packaging==24.1',
+        'packaging==24.2',
     ],
     setup_requires=['pytest-runner'],
     tests_require=['pytest'],
